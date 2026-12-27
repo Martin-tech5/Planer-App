@@ -1,0 +1,1 @@
+{"name": "Mein Planer", "short_name": "Planer", "start_url": "./", "display": "standalone", "background_color": "#f3f5fb", "theme_color": "#5b5bf0", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
